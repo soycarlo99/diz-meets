@@ -1,5 +1,7 @@
 # DizMeets
 
+![DizMeets Screenshot](screenshot.png)
+
 A self-hosted meeting recording and transcription app with AI-powered summaries. Record meetings directly in your browser, get accurate transcriptions via LemonFox AI, and let GPT-4o-mini extract key points and summaries automatically.
 
 ## Features
